@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Renk körlüğü ve bulanık görme</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!--Üst menü:logo ve sayfa içi gezinme bağlantıları-->
+  <header>
+    <nav>
+      <a class="logo" href="index.html">
+        <img src="assets/images/eyelogo.jpeg" alt="logo" width="32">
+        <h1>Renk Körlüğü ve Bulanık Görme</h1>
+      </a>
+      <ul>
+        <li><a href="#">Anasayfa</a></li>
+        <li><a href="#">Test</a></li>
+        <li><a href="#">Simülasyon</a></li>
+        <li><a href="#">Yardım</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Ana içerik-->
+  <main>
+    <!--Hero bölümü:sayfa başlığı, açıklama ve göz görseli-->
+    <section class="hero-section">
+      <article class="hero-text">
+        <h2>Renk Körlüğü ve Bulanık Görme</h2>
+        <p>Görme sağlığınızı test edin ve simülasyonla dünyayı başkalarının gözünden görün.</p>
+      </article>
+
+      <figure class="hero-image">
+        <img src="assets/images/eyephoto.jpeg" alt="eye" width="50" height="50">
+      </figure>
+
+      <!--test alanı:renk körlüğü ve bulanık görme kartlarını bir arada tutar-->
+      <section class="test-area">
+        <section class="tests-container">
+
+          <!-- Renk Körlüğü --->
+          <article class="color-test">
+            <a href="#" class="test-button">
+              Teste Başla
+            </a>
+
+            <section class="test-content">
+
+              <section class="test-text">
+                <h2>Renk Körlüğü</h2>
+                <p>Ishihara renk körlüğü testiyle renkleri ayırt edebilme düzeyinizi ölçün</p>
+              </section>
+
+              <figure class="color-image">
+                <img src="assets/images/colorblind.jpeg" alt="Renk Körlüğü Testi">
+              </figure>
+
+            </section>
+
+          </article>
+
+
+          <!-- Bulanık Görme -->
+          <article class="blur-test">
+
+            <section class="blur-content">
+
+              <section class="blur-text">
+                <h2>Bulanık Görme</h2>
+                <p>bulanık görme simülasyonuyla görme sorunlarının günlük hayata etkisini deneyimleyin</p>
+              </section>
+
+              <figure class="blur-image">
+                <img id="blur-photo" src="assets/images/blurry.jpeg" alt="Bulanık Görme" width="100">
+              </figure>
+
+            </section>
+
+            <section class="blur-control">
+              <label for="blur-range">
+                Bulanıklık Seviyesi
+              </label>
+
+              <input type="range" id="blur-range" min="0" max="100" value="0">
+
+              <output id="blur-value">0%</output>
+            </section>
+
+          </article>
+
+        </section>
+
+
+        <!-- Alt bilgi: site tanıtımı, bağlantılar ve telif hakkı -->
+        <footer class="footer">
+        <!--Geri bildirim formu: kullanıcının öneri ve şikayet formu -->
+        <section id="feedback-form">
+
+  <h2>Öneri ve Şikayet Formu</h2>
+  <p>Fikrinizi bizimle paylaşın!</p>
+
+  <form action="#" method="post">
+
+    <!-- Ad Soyad -->
+    <label for="name">Ad Soyad:</label>
+    <input
+      type="text"
+      id="name"
+      name="name"
+      placeholder="Adınızı girininiz"
+      minlength="2"
+      maxlength="30"
+      required
+    >
+    <br>
+
+    <!-- E-posta -->
+    <label for="email">E-posta:</label>
+    <input
+      type="email"
+      id="email"
+      name="email"
+      placeholder="örnek@mail.com"
+      required
+    
+    >
+    <br>
+
+    <!-- Telefon -->
+    <label for="phone">Telefon:</label>
+    <input
+      type="tel"
+      id="phone"
+      name="phone"
+      placeholder="05XXXXXXXXX"
+      pattern="05[0-9]{9}"
+      required
+    >
+    <br>
+
+    <!-- Öneri veya Şikayet -->
+    <label for="mesaj">Öneri veya Şikayetiniz:</label>
+    <br>
+    <textarea
+      id="mesaj"
+      name="mesaj"
+      placeholder="Önerinizi veya şikayetinizi buraya yazınız..."
+      rows="5"
+      cols="25"
+      required
+    ></textarea>
+    <br>
+  
+    <button type="submit">Gönder</button>
+    <button type="reset">Temizle</button>
+
+  </form>
+
+</section>
+
+    <section class="footer-logo">
+      <h2>Görme sağlığı testi</h2>
+      <p>Renk körlüğü ve bulanık görme simülasyonu</p>
+    </section>
+    <nav>
+      <ul>
+        <li><a href="#">Hakkımızda</a></li>
+        <li><a href="#">İletişim</a></li>
+        <li><a href="#">Geri Bildirim</a></li>
+      </ul>
+    </nav>
+
+    <p>© 2026 Görme sağlığı testi - Tüm hakları saklıdır.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
