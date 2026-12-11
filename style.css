@@ -1,0 +1,376 @@
+/* Renkler ve ortak değişkenler */
+:root {
+  --color-text: #1b1550;
+  --color-muted: #5a5878;
+  --color-primary: #5b3fc4;
+  --color-primary-light: #ece9fb;
+  --color-bg: #f6f5fd;
+  --color-card: #ffffff;
+  --radius: 16px;
+  --shadow: 0 4px 16px rgba(91, 63, 196, 0.1);
+}
+
+/* Genel ayarlar: sıfırlama, yazı tipi ve sayfa arka planı */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Üst menü: logo ve gezinme bağlantıları */
+header {
+  background: var(--color-card);
+  border-bottom: 1px solid var(--color-primary-light);
+}
+
+header nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.logo h1,
+.logo span {
+  font-size: 1.1rem;
+}
+
+header nav ul {
+  display: flex;
+  gap: 28px;
+  font-size: 0.9rem;
+}
+
+header nav ul a {
+  padding-bottom: 6px;
+  border-bottom: 2px solid transparent;
+}
+
+header nav ul a:hover {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
+
+/* Ana içerik kapsayıcısı */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px 40px;
+}
+
+/* Hero bölümü: başlık, açıklama ve göz görseli (iki sütun) */
+.hero-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 24px;
+  padding-top: 48px;
+}
+
+.hero-text h1,
+.hero-text h2 {
+  font-size: 2.6rem;
+  line-height: 1.15;
+  color: var(--color-primary);
+  margin-bottom: 16px;
+}
+
+.hero-text p {
+  color: var(--color-muted);
+  max-width: 46ch;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  border-radius: 50%;
+}
+
+/* Test alanı: iki kartı tüm genişlikte kapsar */
+.test-area {
+  grid-column: 1 / -1;
+  margin-top: 24px;
+}
+
+/* Kartların yan yana dizilimi (flex) */
+.tests-container {
+  display: flex;
+  gap: 24px;
+}
+
+/* Ortak kart stili: renk körlüğü ve bulanık görme */
+.color-test,
+.blur-test {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  background: var(--color-card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.test-content,
+.blur-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.test-text h2,
+.blur-text h2 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.test-text p,
+.blur-text p {
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+/* Renk körlüğü görseli: yuvarlak Ishihara kartı */
+.color-image img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Bulanık görme görseli: bulanıklık JavaScript ile (filter) verilir */
+.blur-image img {
+  width: 150px;
+  height: 110px;
+  border-radius: 12px;
+  object-fit: cover;
+  transition: filter 0.2s ease;
+}
+
+/* Teste başla butonu: kartın altında dolu mor düğme */
+.test-button {
+  order: 2;
+  align-self: flex-start;
+  padding: 10px 24px;
+  background: var(--color-primary);
+  color: #ffffff;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.test-button:hover {
+  background: #4a31a8;
+}
+
+/* Bulanıklık kontrolü: kaydırıcı ve yüzde değeri */
+.blur-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+}
+
+.blur-control input[type="range"] {
+  flex: 1;
+  accent-color: var(--color-primary);
+}
+
+/* Geri bildirim formu: ortalanmış kart */
+#feedback-form {
+  max-width: 640px;
+  margin: 40px auto 0;
+  padding: 28px;
+  background: var(--color-card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+#feedback-form h2 {
+  margin-bottom: 4px;
+}
+
+#feedback-form p {
+  color: var(--color-muted);
+  margin-bottom: 16px;
+}
+
+#feedback-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+#feedback-form input,
+#feedback-form textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid #d6d2ee;
+  border-radius: 10px;
+  font: inherit;
+}
+
+#feedback-form input:focus,
+#feedback-form textarea:focus {
+  outline: 2px solid var(--color-primary);
+  border-color: transparent;
+}
+
+#feedback-form textarea {
+  resize: vertical;
+}
+
+#feedback-form button {
+  margin-top: 16px;
+  margin-right: 8px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#feedback-form button[type="reset"] {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+/* Alt bilgi (footer) */
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px;
+  background: var(--color-primary-light);
+  font-size: 0.9rem;
+}
+
+.footer h2 {
+  font-size: 1rem;
+}
+
+.footer nav ul {
+  display: flex;
+  gap: 20px;
+}
+
+.footer p {
+  width: 100%;
+  text-align: center;
+  color: var(--color-muted);
+}
+
+/* Kullanıcı mesajları */
+.mesaj {
+  min-height: 1.4em;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.mesaj.hata { color: #c62828; }
+.mesaj.basari { color: #2e7d32; }
+#test-mesaj { order: 3; }
+
+/* Hatalı alan */
+#feedback-form input.gecersiz,
+#feedback-form textarea.gecersiz {
+  border-color: #c62828;
+}
+
+/* Geri bildirim listesi */
+#geri-bildirim-listesi {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.kart {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--color-primary-light);
+  border-radius: var(--radius);
+}
+#geri-bildirim-listesi .sil-butonu {
+  margin: 0;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+}
+
+/* Mobil görünüm: dar ekranlarda tek sütun */
+@media (max-width: 768px) {
+  header nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  header nav ul {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-section {
+    grid-template-columns: 1fr;
+    padding-top: 28px;
+  }
+
+  .hero-text h1,
+  .hero-text h2 {
+    font-size: 2rem;
+  }
+
+  .tests-container {
+    flex-direction: column;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+  }
