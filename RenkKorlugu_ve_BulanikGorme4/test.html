@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Renk Körlüğü Testi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="index.html">
+        <img src="assets/images/eyelogo.jpeg" alt="logo" width="32">
+        <span>Renk Körlüğü ve Bulanık Görme</span>
+      </a>
+      <ul>
+        <li><a href="index.html">Anasayfa</a></li>
+        <li><a href="test.html">Test</a></li>
+        <li><a href="renkKorlugu_Nedir.html">Renk Körlüğü Nedir?</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="soru-alani">
+      <h2 class="test-baslik">Renk Körlüğü Testi</h2>
+      <p id="soru-sayac">Soru 1 / 10</p>
+      <h2 id="soru-baslik">Resimde hangi sayıyı görüyorsunuz?</h2>
+
+      <img id="soru-resim" src="assets/images/test1.jpeg" alt="Ishihara test görseli">
+
+      <section id="secenekler"></section>
+      <div id="gezinme">
+        <button type="button" id="onceki-butonu">Önceki</button>
+        <button type="button" id="sonraki-butonu">Sonraki</button>
+      </div>
+
+      <p id="test-sonuc" class="mesaj"></p>
+      <button type="button" id="tekrar-butonu" class="gizli">Testi Tekrarla</button>
+    </section>
+    
+    <section class="gecmis-alani">
+      <h2>Renk Testi Geçmişim</h2>
+      <p id="renk-gecmis-bos" class="mesaj"></p>
+      <ul id="renk-gecmis-listesi" class="gecmis-listesi"></ul>
+      <button type="button" id="renk-gecmis-temizle" class="gecmis-temizle gizli">Tümünü Temizle</button>
+    </section>
+
+    <section id="goz-testi">
+      <h2 class="test-baslik">Harf Tablosu Testi</h2>
+        <p id="goz-sayac"></p>
+        <h2 id="goz-baslik"></h2>
+        <img id="goz-resim" src="assets/images/snellen.jpeg" alt="Harf tablosu">
+        <section id="goz-secenekler"></section>
+        <p id="goz-sonuc" class="mesaj"></p>
+        <button type="button" id="goz-tekrar" class="secenek-butonu gizli">Testi Tekrarla</button>
+    </section>
+    <section class="gecmis-alani">
+      <h2>Harf Testi Geçmişim</h2>
+      <p id="harf-gecmis-bos" class="mesaj"></p>
+      <ul id="harf-gecmis-listesi" class="gecmis-listesi"></ul>
+      <button type="button" id="harf-gecmis-temizle" class="gecmis-temizle gizli">Tümünü Temizle</button>
+    </section>
+</main>
+
+  <script src="js/gecmis.js"></script>
+  <script src="js/test.js"></script>
+  <script src="js/goz.js"></script>
+  
+</body>
+
+</html>
