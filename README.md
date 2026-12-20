@@ -25,4 +25,4 @@ RenkGörüş; renk körlüğü ve bulanık görme sorunlarını uzun yazılar ok
 - **Üniversite / Bölüm:** İstanbul Gelişim Üniversitesi / Ön yüz yazılım geliştirme
 - **Ders:** OYG103 - JavaScript Uygulamaları
 - **Akademik Yıl:** 2026-2027 Güz Dönemi
-- **GitHub Profili:** https://github.com/Nji_alzda
+- **Canlı Site (Live URL):** https://nji-alzda.github.io/Gorusunu-Test-Et/
